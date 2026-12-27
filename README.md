@@ -3,7 +3,7 @@
 An end-to-end data science project that predicts which telecom customers are likely to cancel, explains why,
 and recommends how to keep them.
 
-**Live demo:** http://localhost:8501/
+**Live demo:** https://churn-prediction-retention-sn68uvonrmivs4ymxu9qqw.streamlit.app/
 
 ![App screenshot](reports/app_screenshot(1).png)
 
